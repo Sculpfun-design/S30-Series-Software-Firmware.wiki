@@ -1,1 +1,1 @@
-Welcome to the S30-Series-Software-Firmware wiki!
+[Compiling with PlatformIO](https://github.com/Sculpfun-design/S30-Series-Software-Firmware/wiki/Compiling-with-PlatformIO)
